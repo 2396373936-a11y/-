@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="潘宇辰的个人主页：应届毕业生、创作者、求职者与独立开发者，目标方向为数据分析与大数据技术。"
+    >
+    <title>潘宇辰 | 个人主页</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#home" data-i18n="name">潘宇辰</a>
+      <nav class="nav-links" aria-label="Section navigation">
+        <a href="#about" data-i18n="navAbout">背景</a>
+        <a href="#skills" data-i18n="navSkills">能力</a>
+        <a href="#principles" data-i18n="navPrinciples">方向</a>
+        <a href="#contact" data-i18n="navContact">联系</a>
+      </nav>
+      <button class="language-toggle" type="button" aria-label="Switch language">
+        <span data-lang-label>EN</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero section-reveal" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="role">应届毕业生 / 创作者 / 求职者 / 独立开发者</p>
+          <h1 id="hero-title" data-i18n="headline">认真负责，乐于沟通，勤劳积极。</h1>
+          <p class="hero-text" data-i18n="intro">
+            你好，我是潘宇辰，本科毕业于北京理工大学珠海学院数据科学与大数据技术专业。现在面向数据分析师和大数据技术员方向求职，也持续探索 AI、自然语言处理与独立开发。
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#contact" data-i18n="primaryCta">联系我</a>
+            <a class="button button-secondary" href="#skills" data-i18n="secondaryCta">了解能力</a>
+          </div>
+        </div>
+
+        <aside class="portrait-panel" aria-label="个人照片">
+          <div class="portrait-frame">
+            <img
+              class="portrait-image"
+              src="assets/profile.jpg"
+              alt="潘宇辰的个人照片"
+              width="984"
+              height="1248"
+            >
+          </div>
+          <div class="portrait-meta">
+            <span data-i18n="location">贵州 · 贵阳</span>
+            <span data-i18n="availability">目标方向：数据分析师 / 大数据技术员</span>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="about section-reveal" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="aboutKicker">背景</p>
+          <h2 id="about-title" data-i18n="aboutTitle">从数据科学出发，走向真实问题的解决现场</h2>
+        </div>
+        <p class="wide-copy" data-i18n="aboutBody">
+          我是一名刚毕业的大学生，性格外向、愿意沟通，也愿意把事情踏实推进。虽然暂时没有正式实习和项目经历，但我正在把大学阶段学习到的编程、数据科学、AI 和数学基础，整理成可以持续成长的能力体系。
+        </p>
+        <div class="fact-grid" data-facts></div>
+      </section>
+
+      <section id="skills" class="skills section-reveal" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="skillsKicker">能力</p>
+          <h2 id="skills-title" data-i18n="skillsTitle">把基础能力打牢，再一点点做出成果</h2>
+        </div>
+        <div class="skill-cloud" data-skills></div>
+      </section>
+
+      <section id="principles" class="principles section-reveal" aria-labelledby="principles-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="principlesKicker">成长方向</p>
+          <h2 id="principles-title" data-i18n="principlesTitle">先诚实起步，再持续累积</h2>
+        </div>
+        <div class="principle-grid" data-principles></div>
+      </section>
+
+      <section id="contact" class="contact section-reveal" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow" data-i18n="contactKicker">联系</p>
+          <h2 id="contact-title" data-i18n="contactTitle">欢迎联系我，了解更多学习经历与求职意向。</h2>
+        </div>
+        <div class="contact-links" data-links></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footerText">© 2026 潘宇辰。持续学习，持续更新。</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
